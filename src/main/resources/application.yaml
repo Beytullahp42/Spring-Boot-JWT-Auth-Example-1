@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: web_example
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/test_web_app
+    username: admin
+    password: secretpassword123
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+jwt:
+  secret: omgsosecretjwttoken
